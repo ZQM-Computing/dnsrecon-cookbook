@@ -27,6 +27,10 @@ A **dnsrecon cookbook** — DNS enumeration from the command line. Wave-10 tool 
 
 Practitioners who enumerate DNS records and zones for authorized domains.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
