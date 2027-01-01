@@ -31,6 +31,8 @@ Practitioners who enumerate DNS records and zones for authorized domains.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+For the defensive operating pattern, see [Authorized DNS inventory with DNSRecon](docs/authorized-dns-inventory.md).
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
